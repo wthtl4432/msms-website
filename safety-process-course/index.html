@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>MS² Safety Process Course · Make Safety Make Sense</title>
+<meta name="description" content="Learn how safety actually runs a project, the MS² way, taught live by Troy King. Three Saturdays in June 2027 on Microsoft Teams. $595.">
+<link rel="canonical" href="https://makesafetymakesense.com/safety-process-course/">
+<meta name="theme-color" content="#14203A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Make Safety Make Sense">
+<meta property="og:url" content="https://makesafetymakesense.com/safety-process-course/">
+<meta property="og:title" content="MS² Safety Process Course · taught live by Troy King">
+<meta property="og:description" content="Learn how safety actually runs a project, the MS² way. Three Saturdays in June 2027, live on Microsoft Teams. No travel. $595.">
+<meta property="og:image" content="https://makesafetymakesense.com/img/og-course.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MS² Safety Process Course · taught live by Troy King">
+<meta name="twitter:description" content="Learn how safety actually runs a project, the MS² way. Three Saturdays in June 2027, live on Microsoft Teams. $595.">
+<meta name="twitter:image" content="https://makesafetymakesense.com/img/og-course.jpg">
+<!-- Microsoft Clarity (free visitor analytics) -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zbdfdes9l2");
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"MS² Safety Process Course","description":"How safety actually runs a construction project: MS² risk assessments, SOPs, and how permits tie into the risk assessment. Taught live by Troy King.","provider":{"@type":"Organization","name":"Make Safety Make Sense, LLC","url":"https://makesafetymakesense.com/"},"offers":{"@type":"Offer","price":"595","priceCurrency":"USD","category":"Paid"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online","startDate":"2027-06-05","endDate":"2027-06-26","instructor":{"@type":"Person","name":"Troy King"}}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@500&family=Michroma&display=swap">
+<style>
+:root{
+  --blue:#1F5AD6; --blue-deep:#123A8F; --green:#0B6B2E; --hivis:#FFC21A;
+  --ink:#14203A; --ink-soft:#4A5770; --paper:#F4F6FA; --surface:#FFFFFF; --line:#D9DFEA;
+  --band:#E8EEF8; --on-dark:#FFFFFF; --dark:#0F1B33; --link:#1F5AD6;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Public Sans","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:"IBM Plex Mono",Consolas,"Courier New",monospace;
+  --wrap:1160px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){color-scheme:dark;
+    --ink:#E9EEF7; --ink-soft:#A9B4C9; --paper:#0C1426; --surface:#131F38; --line:#26355A; --band:#16243F; --dark:#08101F; --link:#8FB2FF; --blue:#3C74F0;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+  --ink:#E9EEF7; --ink-soft:#A9B4C9; --paper:#0C1426; --surface:#131F38; --line:#26355A; --band:#16243F; --dark:#08101F; --link:#8FB2FF; --blue:#3C74F0;}
+
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--link)}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;text-wrap:balance;letter-spacing:.005em}
+h1{font-size:clamp(2.6rem,6.4vw,4.6rem);font-weight:800;text-transform:uppercase}
+h2{font-size:clamp(2rem,4vw,2.9rem);font-weight:800;text-transform:uppercase}
+h3{font-size:1.6rem;font-weight:700}
+p{margin:0}
+img{max-width:100%;height:auto}
+.grid2 > *,.grid3 > *{min-width:0}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:20px}
+.eyebrow{font:600 .8rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+.cfr{font:500 .78rem/1.3 var(--mono);color:var(--ink-soft);letter-spacing:.02em}
+.stack{display:flex;flex-direction:column;gap:14px}
+.prose{max-width:64ch}
+.muted{color:var(--ink-soft)}
+:focus-visible{outline:3px solid var(--hivis);outline-offset:2px}
+
+/* top contact bar + header */
+.topbar{background:var(--dark);color:#DCE4F2;font-size:.9rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between;padding-block:7px}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar .tm{color:#AFC0DD}
+header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+header.site::after{content:"";display:block;height:5px;background:repeating-linear-gradient(-45deg,var(--hivis) 0 14px,#16233D 14px 28px)}
+.hdr{display:flex;align-items:center;gap:16px;padding-block:10px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);margin-right:auto}
+.brand svg,.brand img{width:58px;height:58px;flex:none}
+.brand b{font:800 1.45rem/1 var(--display);text-transform:uppercase;letter-spacing:.02em;display:block}
+.brand small{font:600 .72rem/1.2 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+nav.main{display:flex;gap:4px;flex-wrap:wrap}
+nav.main a{font:700 1.08rem/1 var(--display);text-transform:uppercase;letter-spacing:.06em;color:var(--ink);text-decoration:none;padding:10px 9px;white-space:nowrap;border-bottom:3px solid transparent}
+nav.main a:hover{color:var(--blue)}
+nav.main a[aria-current="page"]{border-bottom-color:var(--hivis);color:var(--blue)}
+.menu-btn{display:none;font:700 1rem/1 var(--display);text-transform:uppercase;letter-spacing:.08em;background:var(--blue);color:#fff;border:0;padding:10px 14px;cursor:pointer}
+@media (max-width:1060px){
+  .menu-btn{display:block}
+  nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:var(--surface);flex-direction:column;padding:8px 16px 16px;border-bottom:1px solid var(--line)}
+  nav.main.open{display:flex}
+  .brand small{display:none}
+}
+
+/* buttons */
+.featured{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
+.featured article{background:#fff;border:1px solid var(--line);border-top:6px solid var(--hivis);padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.featured table{border-collapse:collapse;width:100%;max-width:360px}
+.featured td{padding:6px 10px;border-bottom:1px solid var(--line)}
+.featured td:last-child{text-align:right;font-weight:600}
+.featured tr.total td{font-weight:800;border-bottom:none}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 1.1rem/1 var(--display);text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:15px 22px;border:2px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer}
+.btn:hover{background:var(--blue-deep);border-color:var(--blue-deep)}
+.btn.hv{background:var(--hivis);border-color:var(--hivis);color:#14203A}
+.btn.hv:hover{background:#FFD24D;border-color:#FFD24D}
+.btn.ghost{background:transparent;color:var(--blue)}
+.btn.ghost:hover{background:var(--blue);color:#fff}
+.btn.ghost-light{background:transparent;color:#fff;border-color:#fff}
+.btn.ghost-light:hover{background:#fff;color:#14203A}
+
+/* sections */
+section.band{padding-block:72px}
+section.alt{background:var(--band)}
+.page-head{background:var(--dark);color:#fff;padding-block:56px 48px}
+.page-head .eyebrow{color:var(--hivis)}
+.page-head p{color:#D3DCEC;font-size:1.15rem;max-width:60ch}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;align-items:start}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+@media (max-width:820px){.grid2,.grid3{grid-template-columns:1fr}}
+
+/* hero */
+.hero{position:relative;color:#fff;background:#0F1B33 url(img/hero-crane.jpg) 70% 45%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,20,40,.92) 0%,rgba(10,20,40,.7) 42%,rgba(10,20,40,.1) 100%)}
+.hero .wrap{position:relative;padding-block:96px 88px}
+.hero .stack{max-width:620px;gap:22px}
+.hero h1 span{color:var(--hivis)}
+.hero p{font-size:1.2rem;color:#E3E9F4}
+@media (max-width:700px){.hero::before{background:rgba(10,20,40,.8)}.hero .wrap{padding-block:64px}}
+
+.trusted{background:var(--surface);border-bottom:1px solid var(--line)}
+.trusted .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:18px 36px;padding-block:26px}
+.trusted .logo-box{background:#fff;padding:10px 14px;border:1px solid var(--line);display:flex}
+.trusted .logo-box img{height:48px;width:auto}
+.trusted strong{font:800 1.5rem/1.1 var(--display);text-transform:uppercase}
+.trusted p{max-width:60ch;color:var(--ink-soft);font-size:.98rem}
+
+.svc{background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column}
+.svc img{aspect-ratio:16/9;object-fit:cover;width:100%;max-width:100%}
+.svc .in{padding:28px;display:flex;flex-direction:column;gap:14px;flex:1}
+.svc .btns{margin-top:auto;padding-top:6px}
+
+.parasite{display:grid;grid-template-columns:220px minmax(0,1fr);gap:36px;align-items:center}
+.parasite img{width:220px;max-width:100%}
+@media (max-width:700px){.parasite{grid-template-columns:1fr}.parasite img{width:160px}}
+.caption{font-size:.8rem;color:var(--ink-soft)}
+
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:4px solid var(--ink)}
+.why > div{padding:26px 26px 6px 0;display:flex;flex-direction:column;gap:10px}
+.why > div + div{padding-left:26px;border-left:1px solid var(--line)}
+@media (max-width:820px){.why{grid-template-columns:1fr}.why > div + div{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+
+blockquote{margin:0;font:italic 400 1.35rem/1.45 var(--body);max-width:52ch}
+blockquote + cite{display:block;margin-top:10px;font:600 .9rem/1.3 var(--body);font-style:normal;color:var(--ink-soft)}
+
+.cta{background:var(--blue-deep);color:#fff}
+.cta .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding-block:52px}
+.cta h2{color:#fff}
+.cta p{color:#D6E0F5;font-size:1.1rem}
+.cta a.plain{color:#fff;font-weight:700}
+
+/* consulting */
+.tagline{font:800 clamp(1.5rem,3vw,2.1rem)/1.15 var(--display);text-transform:uppercase;color:var(--hivis)}
+.offer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.offer > div{padding:28px 28px 28px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.offer > div:nth-child(even){padding-left:28px;padding-right:0;border-left:1px solid var(--line)}
+@media (max-width:820px){.offer{grid-template-columns:1fr}.offer > div:nth-child(even){padding-left:0;border-left:0}}
+ul.checks{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+ul.checks li{padding-left:30px;position:relative}
+ul.checks li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;background:var(--hivis);box-shadow:inset 0 0 0 2px #16233D}
+.art-pair{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:24px;align-items:end;background:#fff;padding:24px;border:1px solid var(--line)}
+.art-pair figure{margin:0;display:flex;flex-direction:column;gap:8px;align-items:center}
+.art-pair img{width:100%}
+@media (max-width:560px){.art-pair{grid-template-columns:1fr;padding:16px}}
+.art-pair figcaption{font:800 1.2rem/1 var(--display);text-transform:uppercase;color:#14203A}
+.guarantee{border:3px solid var(--green);padding:22px 24px;background:var(--surface)}
+.guarantee strong{color:var(--green)}
+
+/* training */
+.banner{aspect-ratio:1800/620;max-width:100%;width:100%;object-fit:cover;object-position:center 40%;display:block}
+.course{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;padding-block:44px;border-top:1px solid var(--line)}
+.course:first-child{border-top:0;padding-top:0}
+@media (max-width:820px){.course{grid-template-columns:1fr;gap:20px}}
+.facts{background:var(--surface);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:14px;align-self:start}
+.facts dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 16px}
+.facts dt{font:700 .8rem/1.6 var(--body);text-transform:uppercase;letter-spacing:.1em;color:var(--ink-soft)}
+.facts dd{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:.88rem;padding:5px 10px;background:var(--band);border:1px solid var(--line)}
+.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0;border-top:1px solid var(--line)}
+.topics > div{padding:14px 12px 14px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:3px}
+.topics b{font-weight:600}
+.ss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+@media (max-width:820px){.ss{grid-template-columns:1fr}}
+.ss article{background:var(--surface);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:10px}
+.ss .code{font:500 .85rem/1 var(--mono);color:var(--blue)}
+.classes{display:flex;flex-direction:column;border-top:4px solid var(--ink)}
+.class-row{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:24px;align-items:center;padding-block:24px;border-bottom:1px solid var(--line)}
+.date{font:800 1.1rem/1.1 var(--display);text-transform:uppercase;text-align:center;border:2px solid var(--ink);padding:10px 6px}
+.date big{display:block;font-size:2.2rem;line-height:1}
+.date.tbd{border-style:dashed;color:var(--ink-soft);border-color:var(--ink-soft)}
+@media (max-width:700px){.class-row{grid-template-columns:1fr;gap:12px}.date{justify-self:start;padding-inline:18px}}
+
+/* about */
+.about-top{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:start}
+.about-top img{width:100%;max-width:100%;aspect-ratio:1/1;object-fit:cover}
+@media (max-width:820px){.about-top{grid-template-columns:1fr}}
+.creds{display:flex;flex-wrap:wrap;gap:10px}
+.creds span{font:700 .95rem/1 var(--display);text-transform:uppercase;letter-spacing:.06em;padding:9px 12px;background:var(--dark);color:#fff}
+.creds span b{color:var(--hivis)}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.gallery figure{margin:0;position:relative;overflow:hidden;aspect-ratio:4/3}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-size:.8rem;color:#fff;background:linear-gradient(transparent,rgba(8,15,30,.85))}
+@media (max-width:820px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.gallery img{transition:none}}
+
+/* faq */
+.faq{display:flex;flex-direction:column;border-top:4px solid var(--ink);max-width:860px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding-block:20px;font:700 1.45rem/1.15 var(--display)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:800 1.8rem/1 var(--display);color:var(--blue);flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq .ans{padding-bottom:22px;display:flex;gap:20px;align-items:flex-start}
+.faq .ans img{width:96px;flex:none}
+@media (max-width:560px){.faq .ans{flex-direction:column}}
+
+/* contact */
+.contact-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+@media (max-width:720px){.contact-cards{grid-template-columns:1fr}}
+.cc{background:var(--surface);border:1px solid var(--line);padding:28px;display:flex;flex-direction:column;gap:12px}
+.cc .big{font:800 clamp(1.5rem,3.4vw,2.2rem)/1.1 var(--display);word-break:break-word;user-select:all;color:var(--ink)}
+.copy{align-self:flex-start;font:600 .9rem/1 var(--body);background:transparent;border:1px solid var(--line);color:var(--ink);padding:9px 12px;cursor:pointer}
+.copy:hover{border-color:var(--blue);color:var(--blue)}
+
+/* request form */
+.req{background:var(--surface);border:1px solid var(--line);padding:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}
+@media (max-width:720px){.req{grid-template-columns:1fr;padding:20px}}
+.req .full{grid-column:1/-1}
+#request{scroll-margin-top:130px}
+.req label{display:flex;flex-direction:column;gap:6px;font:600 .95rem/1.2 var(--body);color:var(--ink)}
+.req label span.opt{font-weight:400;color:var(--ink-soft)}
+.req input,.req textarea{font:400 1rem/1.4 var(--body);color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:12px;width:100%;box-sizing:border-box}
+.req input:focus,.req textarea:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+.req textarea{min-height:140px;resize:vertical}
+.req .hp{position:absolute;left:-9999px}
+.req .status{margin:0;font-weight:600}
+.req .status.err{color:#B3261E}
+.req-done{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--green);padding:28px}
+
+footer.site{background:var(--dark);color:#C4CEE0;font-size:.92rem}
+footer.site .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:32px;padding-block:48px 24px}
+footer.site h4{margin:0 0 10px;font:700 1.05rem/1 var(--display);text-transform:uppercase;letter-spacing:.08em;color:#fff}
+footer.site a{color:#fff;text-decoration:none}
+footer.site a:hover{text-decoration:underline}
+footer.site .legal{grid-column:1/-1;border-top:1px solid #26355A;padding-top:18px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;color:#8E9BB5;font-size:.84rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+@media (max-width:820px){footer.site .wrap{grid-template-columns:1fr}}
+
+/* MS2 Risk Check app page */
+.app-head{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:48px;align-items:center}
+@media (max-width:820px){.app-head{grid-template-columns:1fr}}
+.phone{justify-self:center;width:100%;max-width:280px;background:#fff;color:#14203A;border:10px solid #0A1222;border-radius:30px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:.9rem}
+.ph-bar{background:#1D60FE;color:#fff;font:600 .72rem/1.2 var(--body);padding:12px 14px;letter-spacing:.02em}
+.ph-body{padding:16px 14px 18px;display:flex;flex-direction:column;gap:10px}
+.page-head .phone p{color:#14203A;font-size:inherit;max-width:none}
+.page-head .phone .ph-step{color:#4A5770}
+.page-head .phone .ph-life{color:#B3261E}
+.ph-step{font:600 .68rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#4A5770}
+.ph-q{font-weight:700;line-height:1.3}
+.ph-yn{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ph-yn span{text-align:center;padding:9px;border:2px solid #D9DFEA;font-weight:700}
+.ph-yn span.on{background:#006400;border-color:#006400;color:#fff}
+.ph-chips{display:flex;flex-wrap:wrap;gap:6px}
+.ph-chips span{font-size:.75rem;padding:4px 8px;border:1px solid #D9DFEA}
+.ph-chips span.on{border-color:#1D60FE;background:#E8EEFF;color:#123A8F;font-weight:600}
+.ph-risk{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;background:#FDCB01;font-weight:600}
+.ph-risk b{font:800 1.3rem/1 var(--display);letter-spacing:.06em}
+.ph-life{font-size:.78rem;font-weight:600;color:#B3261E}
+ol.steps{list-style:none;counter-reset:st;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-top:4px solid var(--ink)}
+ol.steps li{counter-increment:st;padding:22px 20px 8px 0;display:flex;flex-direction:column;gap:8px}
+ol.steps li + li{padding-left:20px;border-left:1px solid var(--line)}
+ol.steps li::before{content:counter(st);font:800 2.4rem/1 var(--display);color:var(--blue)}
+ol.steps b{font:700 1.3rem/1.1 var(--display)}
+ol.steps span{color:var(--ink-soft);font-size:.98rem}
+@media (max-width:980px){ol.steps{grid-template-columns:1fr}ol.steps li + li{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+.offer.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media (max-width:900px){.plans{grid-template-columns:1fr}}
+.plan{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--blue);padding:26px;display:flex;flex-direction:column;gap:12px}
+.plan.addon{border-top-color:var(--green)}
+.plan .price{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font:800 1.4rem/1.2 var(--display);text-transform:uppercase;letter-spacing:.04em;color:var(--ink)}
+.app-band .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}
+@media (max-width:820px){.app-band .wrap{grid-template-columns:1fr}}
+.app-band{background:var(--dark);color:#fff}
+.app-band h2{color:#fff}
+.app-band .eyebrow{color:var(--hivis)}
+.app-band .prose{color:#D3DCEC}
+.app-band .facts{color:var(--ink)}
+.app-band ul.checks{font-size:1.02rem}
+
+[hidden]{display:none!important}
+
+/* Training submenu */
+.nav-group{position:relative;display:flex}
+.nav-group .sub{display:none;position:absolute;top:100%;left:0;z-index:30;min-width:270px;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--hivis);padding:4px 0;box-shadow:0 10px 24px rgba(10,20,40,.12)}
+.nav-group:hover .sub,.nav-group:focus-within .sub{display:block}
+nav.main .nav-group .sub a{display:block;padding:12px 14px;border-bottom:0}
+@media (max-width:1060px){
+  .nav-group{flex-direction:column}
+  .nav-group .sub{display:block;position:static;min-width:0;border:0;box-shadow:none;padding:0 0 0 18px;background:transparent}
+  nav.main .nav-group .sub a{padding:10px 9px;font-size:.98rem}
+}
+/* course promo strip on home page */
+.course-strip{background:var(--hivis);color:#14203A}
+.course-strip .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;padding-block:22px}
+.course-strip img{width:64px;height:64px;flex:none}
+.course-strip .txt{display:flex;gap:16px;align-items:center;flex:1 1 420px}
+.course-strip strong{display:block;font:800 1.55rem/1.1 var(--display);text-transform:uppercase}
+.course-strip p{margin:0;font-weight:600}
+.course-strip .btn{background:#14203A;border-color:#14203A;color:#fff}
+.course-strip .btn:hover{background:#000;border-color:#000}
+/* MS2 Safety Process Course page */
+.course-hero{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:40px;align-items:center}
+.course-hero .course-logo{width:240px;height:240px;justify-self:center}
+@media (max-width:820px){.course-hero{grid-template-columns:1fr}.course-hero .course-logo{width:150px;height:150px;justify-self:start;order:-1}}
+.video-frame{background:#000;border:1px solid var(--line);aspect-ratio:16/9;max-width:960px;width:100%}
+.video-frame video{width:100%;height:100%;display:block}
+.big-price{font:800 3.4rem/1 var(--display);color:var(--ink)}
+.price-box{border-top:6px solid var(--hivis)}
+.class-row{grid-template-columns:150px minmax(0,1fr)}
+#signup,#details,#referral{scroll-margin-top:120px}
+fieldset.yn{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+fieldset.yn legend{font:600 .95rem/1.2 var(--body);color:var(--ink);padding:0;margin-bottom:8px;width:100%}
+.req label.inline{flex-direction:row;align-items:center;gap:8px;font-weight:600}
+.req label.inline input{width:auto;accent-color:var(--blue)}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="tm">Profit Preservation Through Better Risk Management®</span>
+    <span><a href="tel:+13189555476">318-955-5476</a> &nbsp;·&nbsp; <a href="mailto:troyking@makesafetymakesense.com">troyking@makesafetymakesense.com</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap hdr" style="position:relative">
+    <a class="brand" href="/" aria-label="Make Safety Make Sense home">
+      <img src="/img/msms-logo.png" alt="Make Safety Make Sense logo">
+      <span><b>Make Safety Make Sense</b><small>Construction Safety · OSHA Training</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="main" id="mainNav" aria-label="Main">
+      <a href="/#home">Home</a>
+      <a href="/#consulting">Consulting</a>
+      <span class="nav-group">
+        <a href="/#training">Training</a>
+        <span class="sub"><a href="/safety-process-course/" aria-current="page">MS² Safety Process Course</a></span>
+      </span>
+      <a href="/#about">About</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="page-head">
+    <div class="wrap course-hero">
+      <div class="stack" style="gap:18px">
+        <p class="eyebrow">New · MS² Safety Process Course · June 2027</p>
+        <h1>Learn how safety actually runs a project.</h1>
+        <p>The MS² way, taught live by Troy King. Three Saturdays on Microsoft Teams. No travel.</p>
+        <div class="btns">
+          <a class="btn hv" href="#signup">Save My Seat</a>
+          <a class="btn ghost-light" href="#details">Dates and Price</a>
+        </div>
+      </div>
+      <img class="course-logo" src="/img/ms2-logo-480.png" alt="MS² Make Safety Make Sense logo" width="240" height="240">
+    </div>
+  </div>
+
+  <section class="band" id="video-band">
+    <div class="wrap stack" style="gap:16px">
+      <div class="video-frame">
+        <video controls preload="metadata" playsinline poster="/video/ms2-course-announcement-poster.jpg" id="courseVideo">
+          <source src="/video/ms2-course-announcement.mp4" type="video/mp4" onerror="var b=document.getElementById('video-band');if(b)b.hidden=true;">
+        </video>
+      </div>
+      <p class="caption">60-second course announcement.</p>
+    </div>
+  </section>
+
+  <section class="band alt">
+    <div class="wrap grid2">
+      <div class="stack" style="gap:16px">
+        <p class="eyebrow">Who it's for</p>
+        <h2>For people who want into construction safety.</h2>
+        <p class="prose">This course is for people who want into construction safety or are building their years: safety coordinators, craft workers moving into safety, and anyone who would if they could.</p>
+      </div>
+      <div class="facts">
+        <h3>What you learn</h3>
+        <ul class="checks">
+          <li><strong>How safety actually runs a project:</strong> MS² risk assessments, SOPs, and how permits tie into the risk assessment.</li>
+          <li><strong>The MS² way:</strong> no blanket policies, and PPE only where a real hazard is left after the hierarchy of controls.</li>
+          <li><strong>Taught live by Troy King:</strong> 40+ years as a trainer, OSHA 500 authorized trainer since 1995.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="details">
+    <div class="wrap stack" style="gap:36px">
+      <h2>Dates, format and price</h2>
+      <div class="classes">
+        <div class="class-row">
+          <div class="date">Jun 2027<big>5</big></div>
+          <div class="stack" style="gap:4px"><h3>Day 1 · Saturday</h3><p>June 5, 2027 · 8 a.m. to 5 p.m. Eastern · Live on Microsoft Teams</p></div>
+        </div>
+        <div class="class-row">
+          <div class="date">Jun 2027<big>12</big></div>
+          <div class="stack" style="gap:4px"><h3>Day 2 · Saturday</h3><p>June 12, 2027 · 8 a.m. to 5 p.m. Eastern · Live on Microsoft Teams</p></div>
+        </div>
+        <div class="class-row">
+          <div class="date">Jun 2027<big>26</big></div>
+          <div class="stack" style="gap:4px"><h3>Day 3 · Saturday</h3><p>June 26, 2027 · 8 a.m. to 5 p.m. Eastern · Live on Microsoft Teams</p></div>
+        </div>
+      </div>
+      <p class="prose muted">No class on Saturday, June 19, 2027 (Juneteenth).</p>
+
+      <div class="grid2">
+        <div class="facts price-box">
+          <p class="eyebrow">Price</p>
+          <p class="big-price">$595</p>
+          <p>Includes:</p>
+          <ul class="checks">
+            <li>The course reference book</li>
+            <li>One year of access to the MS² training library: about 42 videos now, plus 10 new Safety Spotlights a month</li>
+          </ul>
+        </div>
+        <div class="facts">
+          <h3>Prerequisite</h3>
+          <ul class="checks">
+            <li>An OSHA 30 Construction card from any provider. Don't have one? Take the online course first (we recommend ClickSafety) or join Troy's OSHA 30 in Chattanooga, March 1–5, 2027, $950.</li>
+            <li>A short pass/fail knowledge check before your enrollment is confirmed.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="facts">
+          <h3>Enrollment and payment</h3>
+          <ul class="checks">
+            <li>Invoices go out May 5, 2027.</li>
+            <li>Payment is due May 22, 2027.</li>
+            <li>The course runs with at least 8 paid students. If it doesn't reach 8 by May 22, 2027, nobody is charged.</li>
+            <li>Maximum 20 seats.</li>
+          </ul>
+        </div>
+        <div class="facts">
+          <h3>After the course</h3>
+          <p>Graduates are first in line to be considered when openings come up. No job is guaranteed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="referral">
+    <div class="wrap stack" style="gap:16px">
+      <p class="eyebrow">Referral program</p>
+      <h2>Know someone who needs this?</h2>
+      <p class="prose" style="font-size:1.12rem">Earn $100 cash, or $100 off your own course, for every student you refer who signs up and pays in full. This applies to this course and the March OSHA 30 in Chattanooga. Seats paid for by an employer under a company contract don't count.</p>
+      <p class="prose muted">Make sure the people you refer put your name in the "who referred you" box when they sign up.</p>
+    </div>
+  </section>
+
+  <section class="band" id="signup">
+    <div class="wrap stack" style="gap:14px">
+      <h2>Save your seat</h2>
+      <p class="muted prose">Send us your information and Troy will email you the next steps, including the knowledge check.</p>
+      <form class="req" name="course-signup" method="POST" data-netlify="true" netlify-honeypot="company_url" id="courseForm">
+        <input type="hidden" name="form-name" value="course-signup">
+        <input type="hidden" name="course" value="MS2 Safety Process Course, June 2027">
+        <p class="hp"><label>Leave this empty <input name="company_url" tabindex="-1" autocomplete="off"></label></p>
+        <label>Name<input name="name" required autocomplete="name"></label>
+        <label>Email<input type="email" name="email" required autocomplete="email"></label>
+        <label>Phone<input type="tel" name="phone" required autocomplete="tel"></label>
+        <fieldset class="yn">
+          <legend>Do you have an OSHA 30 Construction card?</legend>
+          <label class="inline"><input type="radio" name="osha30_card" value="Yes" required> Yes</label>
+          <label class="inline"><input type="radio" name="osha30_card" value="No"> No</label>
+        </fieldset>
+        <label class="full">How did you hear about us / who referred you?<input name="referral" placeholder="Name of the person who referred you, or where you heard about the course"></label>
+        <div class="full" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+          <button class="btn hv" type="submit">Save My Seat</button>
+          <p class="status" id="courseStatus" role="status"></p>
+        </div>
+      </form>
+      <div class="req-done" id="courseDone" hidden><h3>Thanks. You're on the list.</h3><p>Troy will email you the next steps. Questions sooner? Call <a href="tel:+13189555476">318-955-5476</a>.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="stack" style="gap:12px">
+      <div style="display:flex;gap:12px;align-items:center"><img src="/img/msms-logo.png" alt="Make Safety Make Sense logo" width="52" height="52"><b style="font:800 1.3rem/1 var(--display);text-transform:uppercase;color:#fff">Make Safety Make Sense, LLC</b></div>
+      <p>Profit Preservation Through Better Risk Management®</p>
+    </div>
+    <div><h4>Pages</h4><ul>
+      <li><a href="/#home">Home</a></li><li><a href="/#consulting">Consulting</a></li><li><a href="/#training">Training</a></li><li><a href="/safety-process-course/">MS² Safety Process Course</a></li><li><a href="/#about">About</a></li><li><a href="/#faq">FAQ</a></li><li><a href="/#contact">Contact</a></li></ul></div>
+    <div><h4>Contact</h4><ul>
+      <li><a href="tel:+13189555476">318-955-5476</a></li>
+      <li><a href="mailto:troyking@makesafetymakesense.com">troyking@makesafetymakesense.com</a></li>
+      <li>makesafetymakesense.com</li></ul></div>
+    <div class="legal"><span>Copyright 2026, Make Safety Make Sense</span><span>This site uses Microsoft Clarity to see how visitors use it.</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.getElementById("mainNav"), btn=document.getElementById("menuBtn");
+  btn.addEventListener("click",function(){ var o=nav.classList.toggle("open"); btn.setAttribute("aria-expanded",o?"true":"false"); });
+  try{ if(window.clarity){ clarity("set","page","course"); clarity("event","view_course"); } }catch(err){}
+  var v=document.getElementById("courseVideo");
+  if(v){
+    var hide=function(){ var b=document.getElementById("video-band"); if(b) b.hidden=true; };
+    var s=v.querySelector("source"); if(s) s.addEventListener("error",hide);
+    v.addEventListener("play",function(){ try{ if(window.clarity) clarity("event","course_video_play"); }catch(err){} },{once:true});
+  }
+  var f=document.getElementById("courseForm");
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var st=document.getElementById("courseStatus"), b=f.querySelector("button[type=submit]");
+    st.className="status"; st.textContent="Sending..."; b.disabled=true;
+    fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()})
+      .then(function(r){ if(!r.ok) throw new Error(r.status);
+        f.hidden=true; document.getElementById("courseDone").hidden=false;
+        try{ if(window.clarity) clarity("event","course_signup_sent"); }catch(err){} })
+      .catch(function(){ b.disabled=false; st.className="status err";
+        st.innerHTML='Sorry, that didn\'t go through. Please call <a href="tel:+13189555476">318-955-5476</a> or email <a href="mailto:troyking@makesafetymakesense.com">troyking@makesafetymakesense.com</a>.'; });
+  });
+})();
+</script>
+
+</body></html>

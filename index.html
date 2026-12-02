@@ -304,6 +304,26 @@ ol.steps span{color:var(--ink-soft);font-size:.98rem}
 .app-band ul.checks{font-size:1.02rem}
 
 [hidden]{display:none!important}
+
+/* Training submenu */
+.nav-group{position:relative;display:flex}
+.nav-group .sub{display:none;position:absolute;top:100%;left:0;z-index:30;min-width:270px;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--hivis);padding:4px 0;box-shadow:0 10px 24px rgba(10,20,40,.12)}
+.nav-group:hover .sub,.nav-group:focus-within .sub{display:block}
+nav.main .nav-group .sub a{display:block;padding:12px 14px;border-bottom:0}
+@media (max-width:1060px){
+  .nav-group{flex-direction:column}
+  .nav-group .sub{display:block;position:static;min-width:0;border:0;box-shadow:none;padding:0 0 0 18px;background:transparent}
+  nav.main .nav-group .sub a{padding:10px 9px;font-size:.98rem}
+}
+/* course promo strip on home page */
+.course-strip{background:var(--hivis);color:#14203A}
+.course-strip .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;padding-block:22px}
+.course-strip img{width:64px;height:64px;flex:none}
+.course-strip .txt{display:flex;gap:16px;align-items:center;flex:1 1 420px}
+.course-strip strong{display:block;font:800 1.55rem/1.1 var(--display);text-transform:uppercase}
+.course-strip p{margin:0;font-weight:600}
+.course-strip .btn{background:#14203A;border-color:#14203A;color:#fff}
+.course-strip .btn:hover{background:#000;border-color:#000}
 </style>
 </head>
 <body>
@@ -340,7 +360,10 @@ ol.steps span{color:var(--ink-soft);font-size:.98rem}
     <nav class="main" id="mainNav" aria-label="Main">
       <a href="#home" data-go="home">Home</a>
       <a href="#consulting" data-go="consulting">Consulting</a>
-      <a href="#training" data-go="training">Training</a>
+      <span class="nav-group">
+        <a href="#training" data-go="training">Training</a>
+        <span class="sub"><a href="/safety-process-course/">MS² Safety Process Course</a></span>
+      </span>
       <a href="#about" data-go="about">About</a>
       <a href="#faq" data-go="faq">FAQ</a>
       <a href="#contact" data-go="contact">Contact</a>
@@ -364,6 +387,16 @@ ol.steps span{color:var(--ink-soft);font-size:.98rem}
       </div>
     </div>
   </section>
+
+  <div class="course-strip">
+    <div class="wrap">
+      <div class="txt">
+        <img src="img/ms2-logo-480.png" alt="" width="64" height="64">
+        <div><strong>New: MS² Safety Process Course</strong><p>Learn how safety actually runs a project. Three Saturdays in June 2027, live on Microsoft Teams. $595.</p></div>
+      </div>
+      <a class="btn" href="/safety-process-course/">See the Course</a>
+    </div>
+  </div>
 
   <div class="trusted">
     <div class="wrap">
@@ -708,6 +741,11 @@ ol.steps span{color:var(--ink-soft);font-size:.98rem}
       <h2>Upcoming Classes</h2>
       <div class="classes">
         <div class="class-row">
+          <div class="date">Jun 2027<big>5–26</big></div>
+          <div class="stack" style="gap:4px"><h3>MS² Safety Process Course</h3><p>Three Saturdays: June 5, 12 and 26, 2027 · Live on Microsoft Teams · $595</p></div>
+          <a class="btn hv" href="/safety-process-course/">See the Course</a>
+        </div>
+        <div class="class-row">
           <div class="date">Mar 2027<big>1–5</big></div>
           <div class="stack" style="gap:4px"><h3>OSHA 30 Hour for Construction</h3><p>March 1–5, 2027 · Chattanooga, Tennessee</p></div>
           <a class="btn hv" href="#contact" data-go="contact" data-anchor="request" data-topic="Reserve a seat: OSHA 30, March 1-5, 2027, Chattanooga">Reserve a Seat</a>
@@ -719,6 +757,7 @@ ol.steps span{color:var(--ink-soft);font-size:.98rem}
         <ul class="checks">
           <li><strong>Minimum enrollment:</strong> classes run with 8 or more paid seats. If a class is under 8 two weeks before the start date, registered students move to the next scheduled class.</li>
           <li><strong>Cancellations:</strong> full refund or transfer to another class up to 14 days before the start date. After that, seats can be transferred to a coworker but are not refundable.</li>
+          <li>The <a href="/safety-process-course/">MS² Safety Process Course</a> has its own enrollment and payment terms, listed on its page.</li>
         </ul>
       </div>
       <div class="stack" style="gap:12px">
@@ -906,7 +945,7 @@ ol.steps span{color:var(--ink-soft);font-size:.98rem}
       <p>Profit Preservation Through Better Risk Management®</p>
     </div>
     <div><h4>Pages</h4><ul>
-      <li><a href="#home" data-go="home">Home</a></li><li><a href="#consulting" data-go="consulting">Consulting</a></li><li><a href="#training" data-go="training">Training</a></li><li><a href="#about" data-go="about">About</a></li><li><a href="#faq" data-go="faq">FAQ</a></li><li><a href="#contact" data-go="contact">Contact</a></li></ul></div>
+      <li><a href="#home" data-go="home">Home</a></li><li><a href="#consulting" data-go="consulting">Consulting</a></li><li><a href="#training" data-go="training">Training</a></li><li><a href="/safety-process-course/">MS² Safety Process Course</a></li><li><a href="#about" data-go="about">About</a></li><li><a href="#faq" data-go="faq">FAQ</a></li><li><a href="#contact" data-go="contact">Contact</a></li></ul></div>
     <div><h4>Contact</h4><ul>
       <li><a href="tel:+13189555476">318-955-5476</a></li>
       <li><a href="mailto:troyking@makesafetymakesense.com">troyking@makesafetymakesense.com</a></li>
