@@ -96,11 +96,14 @@ nav.main a[aria-current="page"]{border-bottom-color:var(--hivis);color:var(--blu
 
 /* buttons */
 .featured{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
-.featured article{background:#fff;border:1px solid var(--line);border-top:6px solid var(--hivis);padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.featured article{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--hivis);padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
 .featured table{border-collapse:collapse;width:100%;max-width:360px}
 .featured td{padding:6px 10px;border-bottom:1px solid var(--line)}
 .featured td:last-child{text-align:right;font-weight:600}
 .featured tr.total td{font-weight:800;border-bottom:none}
+.case-study{background:var(--surface);border:1px solid var(--line);border-left:8px solid var(--hivis);padding:28px;display:flex;flex-direction:column;gap:14px}
+.case-study .case-lead{margin:0;font-size:1.3rem;line-height:1.4;font-weight:600}
+.case-study .case-lead b{font:800 2.1rem/1.1 var(--display);white-space:nowrap}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;gap:8px;font:700 1.1rem/1 var(--display);text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:15px 22px;border:2px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer}
 .btn:hover{background:var(--blue-deep);border-color:var(--blue-deep)}
@@ -501,6 +504,15 @@ nav.main .nav-group .sub a{display:block;padding:12px 14px;border-bottom:0}
           <div class="btns"><a class="btn" href="#contact" data-go="contact">Ask Us How</a></div>
         </article>
       </div>
+      <article class="case-study" id="case-study">
+        <p class="eyebrow">Case Study</p>
+        <h3>Just in case you're wondering...</h3>
+        <p class="case-lead">Troy's largest savings to date: an estimated <b>$700,000 a year.</b> From changing two rules.</p>
+        <p class="prose">Everybody at this large consumer goods plant thought those two rules made the job safer. They didn't. They just made it cost more.</p>
+        <p class="prose">As site safety manager for the general contractor, Troy went through five years of the plant's own records. Changing those two rules would have saved more than $500,000 in the lowest year and $1.2 million in the highest. He and the plant agreed on $700,000 as the potential yearly savings, and the changes went in the next year.</p>
+        <p class="prose"><strong>Which two rules? That's what the phone call is for.</strong></p>
+        <div class="btns"><a class="btn hv" href="tel:+13189555476">Call 318-955-5476</a></div>
+      </article>
       <div class="stack" style="gap:12px">
         <h3>20 more are waiting on your site.</h3>
         <p class="prose">These are two of the Profit Parasites we find most often. We've identified 20 more that are common to almost every site, and most companies have several. Find out which ones are eating into your projects.</p>
